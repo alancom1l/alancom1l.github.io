@@ -1,0 +1,15 @@
+title: Alan Aristides — Backend
+description: Java, Spring Boot, microsserviços, Kafka e APIs REST. Notas práticas de um desenvolvedor backend.
+lang: pt-BR
+url: "https://alancom1l.github.io"
+baseurl: ""
+author:
+  name: Alan Diego Oliveira Aristides
+future: true
+markdown: kramdown
+permalink: /:year/:month/:day/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+exclude:
+  - README.md

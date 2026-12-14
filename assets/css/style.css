@@ -1,0 +1,14 @@
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.65; }
+.site-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem 1.5rem; padding: 1rem 1.25rem; border-bottom: 1px solid rgba(128,128,128,.35); }
+.site-title { font-weight: 700; font-size: 1.15rem; text-decoration: none; color: inherit; }
+.site-header nav a { margin-left: 1rem; }
+.container { max-width: 760px; margin: 0 auto; padding: 1.5rem 1.25rem 3rem; }
+.post-meta { opacity: .7; font-size: .9rem; }
+.post-list { list-style: none; padding: 0; }
+.post-list li { margin: 1.5rem 0; }
+.post-list h2 { margin: 0 0 .25rem; font-size: 1.35rem; }
+pre { overflow-x: auto; padding: 1rem; border-radius: 8px; background: rgba(128,128,128,.15); }
+code { font-family: ui-monospace, Consolas, monospace; font-size: .92em; }
+.site-footer { border-top: 1px solid rgba(128,128,128,.35); padding: 1rem 1.25rem; text-align: center; opacity: .8; font-size: .9rem; }
