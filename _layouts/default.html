@@ -4,12 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% seo %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
   {% feed_meta %}
 </head>
 <body>
   <header class="site-header">
-    <a class="site-title" href="{{ '/' | relative_url }}">Alan Aristides</a>
+    <a class="site-title" href="{{ '/' | relative_url }}">alan aristides<span class="dot">.</span></a>
     <nav>
       <a href="{{ '/' | relative_url }}">Artigos</a>
       <a href="{{ '/sobre/' | relative_url }}">Sobre</a>
@@ -21,7 +24,7 @@
     {{ content }}
   </main>
   <footer class="site-footer">
-    <p>Backend Developer · Java &amp; Spring Boot · Microsserviços, Kafka e APIs REST</p>
+    <p>Alan Aristides · Backend Developer<br>Java &amp; Spring Boot · Microsserviços, Kafka e APIs REST</p>
   </footer>
 </body>
 </html>
